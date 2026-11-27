@@ -1,6 +1,6 @@
 
 import React, { useState, useMemo, useEffect, useRef } from 'react';
-import { Calculator, ArrowLeft, ExternalLink, TrendingUp, Shield, Lock, Sun, Moon, FileDown } from 'lucide-react';
+import { Calculator, ArrowLeft, TrendingUp, Shield, Lock, Sun, Moon, FileDown } from 'lucide-react';
 import { CltInputs, PjInputs } from './types';
 import { calculateFullComparison } from './services/calculator';
 import AdUnit from './components/AdUnit';
@@ -1710,7 +1710,7 @@ const App: React.FC = () => {
               <span>© {year} CLT vs PJ</span>
             </div>
             <a
-              href="https://orlamsolutions.or.app.br/"
+              href="https://orlamtech.or.app.br/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-[10px] font-bold tracking-widest uppercase transition-colors"
@@ -1718,7 +1718,14 @@ const App: React.FC = () => {
               onMouseEnter={e => (e.currentTarget.style.color = pjColor)}
               onMouseLeave={e => (e.currentTarget.style.color = 'var(--t3)')}
             >
-              Orlam Solutions <ExternalLink className="w-3 h-3" />
+              Gerenciado por
+              <img
+                src={`/brand/orlam-tech-horizontal-sem-assinatura-${isDark ? 'color-light' : 'color'}.svg`}
+                alt="Orlam Tech"
+                width={631}
+                height={196}
+                className="h-7 w-auto"
+              />
             </a>
           </div>
         </div>
